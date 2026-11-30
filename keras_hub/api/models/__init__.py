@@ -109,6 +109,12 @@ from keras_hub.src.models.blip2.blip2_seq_2_seq_lm_preprocessor import (
 from keras_hub.src.models.blip2.blip2_vision_encoder import (
     BLIP2VisionEncoder as BLIP2VisionEncoder,
 )
+from keras_hub.src.models.block_diffusion_lm import (
+    BlockDiffusionLM as BlockDiffusionLM,
+)
+from keras_hub.src.models.block_diffusion_lm_preprocessor import (
+    BlockDiffusionLMPreprocessor as BlockDiffusionLMPreprocessor,
+)
 from keras_hub.src.models.bloom.bloom_backbone import (
     BloomBackbone as BloomBackbone,
 )
@@ -220,6 +226,18 @@ from keras_hub.src.models.depth_estimator import (
 from keras_hub.src.models.depth_estimator_preprocessor import (
     DepthEstimatorPreprocessor as DepthEstimatorPreprocessor,
 )
+from keras_hub.src.models.diffusion_gemma.diffusion_gemma_backbone import (
+    DiffusionGemmaBackbone as DiffusionGemmaBackbone,
+)
+from keras_hub.src.models.diffusion_gemma.diffusion_gemma_block_diffusion_lm import (
+    DiffusionGemmaBlockDiffusionLM as DiffusionGemmaBlockDiffusionLM,
+)
+from keras_hub.src.models.diffusion_gemma.diffusion_gemma_block_diffusion_lm_preprocessor import (
+    DiffusionGemmaBlockDiffusionLMPreprocessor as DiffusionGemmaBlockDiffusionLMPreprocessor,
+)
+from keras_hub.src.models.diffusion_gemma.diffusion_gemma_tokenizer import (
+    DiffusionGemmaTokenizer as DiffusionGemmaTokenizer,
+)
 from keras_hub.src.models.dinov2.dinov2_backbone import (
     DINOV2Backbone as DINOV2Backbone,
 )
@@ -270,6 +288,18 @@ from keras_hub.src.models.electra.electra_backbone import (
 )
 from keras_hub.src.models.electra.electra_tokenizer import (
     ElectraTokenizer as ElectraTokenizer,
+)
+from keras_hub.src.models.embedding_gemma2.embedding_gemma2_backbone import (
+    EmbeddingGemma2Backbone as EmbeddingGemma2Backbone,
+)
+from keras_hub.src.models.embedding_gemma2.embedding_gemma2_text_embedder import (
+    EmbeddingGemma2TextEmbedder as EmbeddingGemma2TextEmbedder,
+)
+from keras_hub.src.models.embedding_gemma2.embedding_gemma2_text_embedder_preprocessor import (
+    EmbeddingGemma2TextEmbedderPreprocessor as EmbeddingGemma2TextEmbedderPreprocessor,
+)
+from keras_hub.src.models.embedding_gemma2.embedding_gemma2_tokenizer import (
+    EmbeddingGemma2Tokenizer as EmbeddingGemma2Tokenizer,
 )
 from keras_hub.src.models.esm.esm_backbone import ESMBackbone as ESM2Backbone
 from keras_hub.src.models.esm.esm_backbone import ESMBackbone as ESMBackbone
@@ -517,6 +547,21 @@ from keras_hub.src.models.mistral.mistral_tokenizer import (
 from keras_hub.src.models.mistral.mistral_tokenizer import (
     MistralTokenizer as MistralTokenizer,
 )
+from keras_hub.src.models.mistral3.mistral3_backbone import (
+    Mistral3Backbone as Mistral3Backbone,
+)
+from keras_hub.src.models.mistral3.mistral3_causal_lm import (
+    Mistral3CausalLM as Mistral3CausalLM,
+)
+from keras_hub.src.models.mistral3.mistral3_causal_lm_preprocessor import (
+    Mistral3CausalLMPreprocessor as Mistral3CausalLMPreprocessor,
+)
+from keras_hub.src.models.mistral3.mistral3_tokenizer import (
+    Mistral3Tokenizer as Mistral3Tokenizer,
+)
+from keras_hub.src.models.mistral3.mistral3_vision_encoder import (
+    Mistral3VisionEncoder as Mistral3VisionEncoder,
+)
 from keras_hub.src.models.mit.mit_backbone import MiTBackbone as MiTBackbone
 from keras_hub.src.models.mit.mit_image_classifier import (
     MiTImageClassifier as MiTImageClassifier,
@@ -535,6 +580,30 @@ from keras_hub.src.models.mixtral.mixtral_causal_lm_preprocessor import (
 )
 from keras_hub.src.models.mixtral.mixtral_tokenizer import (
     MixtralTokenizer as MixtralTokenizer,
+)
+from keras_hub.src.models.mobile_bert.mobile_bert_backbone import (
+    MobileBertBackbone as MobileBertBackbone,
+)
+from keras_hub.src.models.mobile_bert.mobile_bert_masked_lm import (
+    MobileBertMaskedLM as MobileBertMaskedLM,
+)
+from keras_hub.src.models.mobile_bert.mobile_bert_masked_lm_preprocessor import (
+    MobileBertMaskedLMPreprocessor as MobileBertMaskedLMPreprocessor,
+)
+from keras_hub.src.models.mobile_bert.mobile_bert_text_classifier import (
+    MobileBertTextClassifier as MobileBertTextClassifier,
+)
+from keras_hub.src.models.mobile_bert.mobile_bert_text_classifier_preprocessor import (
+    MobileBertTextClassifierPreprocessor as MobileBertTextClassifierPreprocessor,
+)
+from keras_hub.src.models.mobile_bert.mobile_bert_text_embedder import (
+    MobileBertTextEmbedder as MobileBertTextEmbedder,
+)
+from keras_hub.src.models.mobile_bert.mobile_bert_text_embedder_preprocessor import (
+    MobileBertTextEmbedderPreprocessor as MobileBertTextEmbedderPreprocessor,
+)
+from keras_hub.src.models.mobile_bert.mobile_bert_tokenizer import (
+    MobileBertTokenizer as MobileBertTokenizer,
 )
 from keras_hub.src.models.mobilenet.mobilenet_backbone import (
     MobileNetBackbone as MobileNetBackbone,
@@ -569,6 +638,12 @@ from keras_hub.src.models.modern_bert.modern_bert_text_classifier import (
 from keras_hub.src.models.modern_bert.modern_bert_text_classifier_preprocessor import (
     ModernBertTextClassifierPreprocessor as ModernBertTextClassifierPreprocessor,
 )
+from keras_hub.src.models.modern_bert.modern_bert_text_embedder import (
+    ModernBertTextEmbedder as ModernBertTextEmbedder,
+)
+from keras_hub.src.models.modern_bert.modern_bert_text_embedder_preprocessor import (
+    ModernBertTextEmbedderPreprocessor as ModernBertTextEmbedderPreprocessor,
+)
 from keras_hub.src.models.modern_bert.modern_bert_tokenizer import (
     ModernBertTokenizer as ModernBertTokenizer,
 )
@@ -584,6 +659,36 @@ from keras_hub.src.models.moonshine.moonshine_backbone import (
 from keras_hub.src.models.moonshine.moonshine_tokenizer import (
     MoonshineTokenizer as MoonshineTokenizer,
 )
+from keras_hub.src.models.mpnet.mpnet_backbone import (
+    MPNetBackbone as MPNetBackbone,
+)
+from keras_hub.src.models.mpnet.mpnet_text_embedder import (
+    MPNetTextEmbedder as MPNetTextEmbedder,
+)
+from keras_hub.src.models.mpnet.mpnet_text_embedder_preprocessor import (
+    MPNetTextEmbedderPreprocessor as MPNetTextEmbedderPreprocessor,
+)
+from keras_hub.src.models.mpnet.mpnet_tokenizer import (
+    MPNetTokenizer as MPNetTokenizer,
+)
+from keras_hub.src.models.muse_glimmer.muse_glimmer_assistant_causal_lm import (
+    MuseGlimmerAssistantCausalLM as MuseGlimmerAssistantCausalLM,
+)
+from keras_hub.src.models.muse_glimmer.muse_glimmer_backbone import (
+    MuseGlimmerBackbone as MuseGlimmerBackbone,
+)
+from keras_hub.src.models.muse_glimmer.muse_glimmer_causal_lm import (
+    MuseGlimmerCausalLM as MuseGlimmerCausalLM,
+)
+from keras_hub.src.models.muse_glimmer.muse_glimmer_causal_lm_preprocessor import (
+    MuseGlimmerCausalLMPreprocessor as MuseGlimmerCausalLMPreprocessor,
+)
+from keras_hub.src.models.muse_glimmer.muse_glimmer_tokenizer import (
+    MuseGlimmerTokenizer as MuseGlimmerTokenizer,
+)
+from keras_hub.src.models.muse_glimmer.muse_glimmer_vision_encoder import (
+    MuseGlimmerVisionEncoder as MuseGlimmerVisionEncoder,
+)
 from keras_hub.src.models.object_detector import (
     ObjectDetector as ImageObjectDetector,
 )
@@ -595,6 +700,18 @@ from keras_hub.src.models.object_detector_preprocessor import (
 )
 from keras_hub.src.models.object_detector_preprocessor import (
     ObjectDetectorPreprocessor as ObjectDetectorPreprocessor,
+)
+from keras_hub.src.models.openai_privacy_filter.openai_privacy_filter_backbone import (
+    OpenAIPrivacyFilterBackbone as OpenAIPrivacyFilterBackbone,
+)
+from keras_hub.src.models.openai_privacy_filter.openai_privacy_filter_token_classifier import (
+    OpenAIPrivacyFilterTokenClassifier as OpenAIPrivacyFilterTokenClassifier,
+)
+from keras_hub.src.models.openai_privacy_filter.openai_privacy_filter_token_classifier_preprocessor import (
+    OpenAIPrivacyFilterTokenClassifierPreprocessor as OpenAIPrivacyFilterTokenClassifierPreprocessor,
+)
+from keras_hub.src.models.openai_privacy_filter.openai_privacy_filter_tokenizer import (
+    OpenAIPrivacyFilterTokenizer as OpenAIPrivacyFilterTokenizer,
 )
 from keras_hub.src.models.opt.opt_backbone import OPTBackbone as OPTBackbone
 from keras_hub.src.models.opt.opt_causal_lm import OPTCausalLM as OPTCausalLM
@@ -659,6 +776,36 @@ from keras_hub.src.models.qwen.qwen_tokenizer import (
 from keras_hub.src.models.qwen.qwen_tokenizer import (
     QwenTokenizer as QwenTokenizer,
 )
+from keras_hub.src.models.qwen2_5_vl.qwen2_5_vl_backbone import (
+    Qwen2_5VLBackbone as Qwen2_5VLBackbone,
+)
+from keras_hub.src.models.qwen2_5_vl.qwen2_5_vl_causal_lm import (
+    Qwen2_5VLCausalLM as Qwen2_5VLCausalLM,
+)
+from keras_hub.src.models.qwen2_5_vl.qwen2_5_vl_causal_lm_preprocessor import (
+    Qwen2_5VLCausalLMPreprocessor as Qwen2_5VLCausalLMPreprocessor,
+)
+from keras_hub.src.models.qwen2_5_vl.qwen2_5_vl_tokenizer import (
+    Qwen2_5VLTokenizer as Qwen2_5VLTokenizer,
+)
+from keras_hub.src.models.qwen2_5_vl.qwen2_5_vl_vision_encoder import (
+    Qwen2_5VLVisionEncoder as Qwen2_5VLVisionEncoder,
+)
+from keras_hub.src.models.qwen2_vl.qwen2_vl_backbone import (
+    Qwen2VLBackbone as Qwen2VLBackbone,
+)
+from keras_hub.src.models.qwen2_vl.qwen2_vl_causal_lm import (
+    Qwen2VLCausalLM as Qwen2VLCausalLM,
+)
+from keras_hub.src.models.qwen2_vl.qwen2_vl_causal_lm_preprocessor import (
+    Qwen2VLCausalLMPreprocessor as Qwen2VLCausalLMPreprocessor,
+)
+from keras_hub.src.models.qwen2_vl.qwen2_vl_tokenizer import (
+    Qwen2VLTokenizer as Qwen2VLTokenizer,
+)
+from keras_hub.src.models.qwen2_vl.qwen2_vl_vision_encoder import (
+    Qwen2VLVisionEncoder as Qwen2VLVisionEncoder,
+)
 from keras_hub.src.models.qwen3.qwen3_backbone import (
     Qwen3Backbone as Qwen3Backbone,
 )
@@ -707,6 +854,18 @@ from keras_hub.src.models.qwen3_5_moe.qwen3_5_moe_tokenizer import (
 from keras_hub.src.models.qwen3_5_moe.qwen3_5_moe_video_converter import (
     Qwen3_5MoeVideoConverter as Qwen3_5MoeVideoConverter,
 )
+from keras_hub.src.models.qwen3_asr.qwen3_asr_backbone import (
+    Qwen3ASRBackbone as Qwen3ASRBackbone,
+)
+from keras_hub.src.models.qwen3_asr.qwen3_asr_causal_lm import (
+    Qwen3ASRCausalLM as Qwen3ASRCausalLM,
+)
+from keras_hub.src.models.qwen3_asr.qwen3_asr_causal_lm_preprocessor import (
+    Qwen3ASRCausalLMPreprocessor as Qwen3ASRCausalLMPreprocessor,
+)
+from keras_hub.src.models.qwen3_asr.qwen3_asr_tokenizer import (
+    Qwen3ASRTokenizer as Qwen3ASRTokenizer,
+)
 from keras_hub.src.models.qwen3_moe.qwen3_moe_backbone import (
     Qwen3MoeBackbone as Qwen3MoeBackbone,
 )
@@ -718,6 +877,21 @@ from keras_hub.src.models.qwen3_moe.qwen3_moe_causal_lm_preprocessor import (
 )
 from keras_hub.src.models.qwen3_moe.qwen3_moe_tokenizer import (
     Qwen3MoeTokenizer as Qwen3MoeTokenizer,
+)
+from keras_hub.src.models.qwen3_vl.qwen3_vl_backbone import (
+    Qwen3VLBackbone as Qwen3VLBackbone,
+)
+from keras_hub.src.models.qwen3_vl.qwen3_vl_causal_lm import (
+    Qwen3VLCausalLM as Qwen3VLCausalLM,
+)
+from keras_hub.src.models.qwen3_vl.qwen3_vl_causal_lm_preprocessor import (
+    Qwen3VLCausalLMPreprocessor as Qwen3VLCausalLMPreprocessor,
+)
+from keras_hub.src.models.qwen3_vl.qwen3_vl_tokenizer import (
+    Qwen3VLTokenizer as Qwen3VLTokenizer,
+)
+from keras_hub.src.models.qwen3_vl.qwen3_vl_vision_encoder import (
+    Qwen3VLVisionEncoder as Qwen3VLVisionEncoder,
 )
 from keras_hub.src.models.qwen_moe.qwen_moe_backbone import (
     QwenMoeBackbone as QwenMoeBackbone,
@@ -874,6 +1048,21 @@ from keras_hub.src.models.smollm3.smollm3_tokenizer import (
 from keras_hub.src.models.smollm3.smollm3_tokenizer import (
     SmolLM3Tokenizer as SmolLMTokenizer,
 )
+from keras_hub.src.models.smolvlm2.smolvlm2_backbone import (
+    SmolVLM2Backbone as SmolVLM2Backbone,
+)
+from keras_hub.src.models.smolvlm2.smolvlm2_causal_lm import (
+    SmolVLM2CausalLM as SmolVLM2CausalLM,
+)
+from keras_hub.src.models.smolvlm2.smolvlm2_causal_lm_preprocessor import (
+    SmolVLM2CausalLMPreprocessor as SmolVLM2CausalLMPreprocessor,
+)
+from keras_hub.src.models.smolvlm2.smolvlm2_tokenizer import (
+    SmolVLM2Tokenizer as SmolVLM2Tokenizer,
+)
+from keras_hub.src.models.smolvlm2.smolvlm2_vision_encoder import (
+    SmolVLM2VisionEncoder as SmolVLM2VisionEncoder,
+)
 from keras_hub.src.models.stable_diffusion_3.stable_diffusion_3_backbone import (
     StableDiffusion3Backbone as StableDiffusion3Backbone,
 )
@@ -946,6 +1135,12 @@ from keras_hub.src.models.text_embedder_preprocessor import (
 from keras_hub.src.models.text_to_image import TextToImage as TextToImage
 from keras_hub.src.models.text_to_image_preprocessor import (
     TextToImagePreprocessor as TextToImagePreprocessor,
+)
+from keras_hub.src.models.token_classifier import (
+    TokenClassifier as TokenClassifier,
+)
+from keras_hub.src.models.token_classifier_preprocessor import (
+    TokenClassifierPreprocessor as TokenClassifierPreprocessor,
 )
 from keras_hub.src.models.vgg.vgg_backbone import VGGBackbone as VGGBackbone
 from keras_hub.src.models.vgg.vgg_image_classifier import (
