@@ -8,7 +8,7 @@ from keras_hub.src.models.phi3.phi3_causal_lm import Phi3CausalLM
 from keras_hub.src.tests.test_case import TestCase
 from keras_hub.src.utils.transformers import convert_phi3
 
-HF_MODEL_ID = "katuni4ka/tiny-random-phi3"
+HF_MODEL_ID = "microsoft/Phi-3-mini-4k-instruct"
 HF_PRESET = f"hf://{HF_MODEL_ID}"
 
 

@@ -1,9 +1,6 @@
-import sys
-
 import numpy as np
 
 from keras_hub.src.models.phi3.phi3_backbone import Phi3Backbone
-from keras_hub.src.utils.preset_utils import check_file_exists
 from keras_hub.src.utils.preset_utils import get_file
 from keras_hub.src.utils.preset_utils import load_json
 
@@ -72,12 +69,6 @@ def _get_rope_scaling(transformers_config):
 
 
 def convert_weights(backbone, loader, transformers_config):
-    if transformers_config.get("attention_bias", False):
-        raise ValueError(
-            "`Phi3Backbone` does not support attention biases. "
-            "The checkpoint config sets `attention_bias=True`."
-        )
-
     hidden_dim = backbone.hidden_dim
     intermediate_dim = backbone.intermediate_dim
     num_query_heads = backbone.num_query_heads
@@ -177,16 +168,13 @@ def convert_weights(backbone, loader, transformers_config):
 
 
 def convert_tokenizer(cls, preset, **kwargs):
-    for module_name in (
-        "transformers.utils.sentencepiece_model_pb2_new",
-        "transformers.utils.sentencepiece_model_pb2",
-        "sentencepiece.sentencepiece_model_pb2",
-    ):
-        if module_name in sys.modules:
-            sp_pb2 = sys.modules[module_name]
-            break
-    else:
-        from sentencepiece import sentencepiece_model_pb2 as sp_pb2
+    from sentencepiece import sentencepiece_model_pb2 as sp_pb2
+
+    tokenizer_json = load_json(preset, "tokenizer.json")
+    added_tokens = {
+        token["content"]: token["id"]
+        for token in tokenizer_json.get("added_tokens", [])
+    }
 
     model_proto = sp_pb2.ModelProto()
     proto_path = get_file(preset, "tokenizer.model")
@@ -195,19 +183,6 @@ def convert_tokenizer(cls, preset, **kwargs):
     else:
         with open(proto_path, "rb") as proto_file:
             model_proto.ParseFromString(proto_file.read())
-
-    if check_file_exists(preset, "added_tokens.json"):
-        added_tokens = load_json(preset, "added_tokens.json")
-    elif check_file_exists(preset, "tokenizer_config.json"):
-        tokenizer_config = load_json(preset, "tokenizer_config.json")
-        added_tokens = {
-            token["content"]: int(token_id)
-            for token_id, token in tokenizer_config.get(
-                "added_tokens_decoder", {}
-            ).items()
-        }
-    else:
-        added_tokens = {}
 
     for token, token_id in sorted(added_tokens.items(), key=lambda x: x[1]):
         if token_id < len(model_proto.pieces):
